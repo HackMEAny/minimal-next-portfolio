@@ -29,6 +29,131 @@ export interface ProjectInterface {
 
 export const Projects: ProjectInterface[] = [
   {
+    id: "slow-simmer",
+    companyName: "Slow Simmer — The Supper Club",
+    type: "Professional",
+    category: ["Full Stack", "Web Dev", "UI/UX"],
+    shortDescription:
+      "Full-stack booking platform and editorial site for Slow Simmer, an intimate supper club hosting seasonal evenings in Kolkata & Bangalore.",
+    websiteLink: "https://slowsimmer.hotelsweethomeinternational.com/",
+    techStack: [
+      "Next.js",
+      "React",
+      "Typescript",
+      "Tailwind CSS",
+      "Vercel",
+      "Google Cloud",
+    ],
+    startDate: new Date("2026-07-02"),
+    endDate: new Date("2026-12-25"),
+    companyLogoImg: "/projects/slow-simmer/image.png",
+    pagesInfoArr: [
+      {
+        title: "Landing & Editorial Experience",
+        description:
+          "Editorial supper club landing page with Bodoni Moda & Jost typography, Lenis smooth scrolling, GSAP reveal animations, dark/light theme support, and dynamic gallery/video sections.",
+        imgArr: ["/projects/slow-simmer/image.png"],
+      },
+      {
+        title: "Registration & Payment Flow",
+        description:
+          "End-to-end seat reservation powered by React Hook Form, Zod validation, live per-location capacity checks via Google Sheets, Razorpay order creation/verification with webhooks, and Brevo confirmation emails.",
+        imgArr: [],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "Slow Simmer is a production Next.js 16 (App Router) web application for a private supper club hosting intimate 5–6 seat seasonal evenings in Kolkata & Bangalore. It combines an editorial, motion-led landing experience with a full-stack reservation and payment pipeline.",
+      ],
+      bullets: [
+        "Payments & Webhooks: Razorpay order creation, signature verification, and webhook handling (/api/orders/create, /api/orders/verify, /api/webhooks/razorpay) with Brevo transactional emails.",
+        "Google Workspace Backend: Google Sheets for registration persistence and live per-location seat capacity tracking, plus Google Drive API endpoints (/api/gallery, /api/videos) for dynamic media.",
+        "UX & Motion: Built with Tailwind CSS v4, Radix UI/shadcn components, Lenis smooth scroll, GSAP animations, and full dark/light theme support.",
+        "SEO & Reliability: Dynamic metadata, OpenGraph/Twitter tags, LocalBusiness JSON-LD schema, sitemap/robots routes, and Vitest + React Testing Library test coverage.",
+      ],
+    },
+  },
+  {
+    id: "reelflow",
+    companyName: "ReelFlow — AutoScroll & Time Tracker",
+    type: "Personal",
+    category: ["Frontend", "Web Dev", "UI/UX"],
+    shortDescription:
+      "Privacy-first Manifest V3 browser extension that auto-scrolls YouTube Shorts, Instagram Reels & Facebook Reels, skips ads, and tracks watch time locally.",
+    websiteLink:
+      "https://microsoftedge.microsoft.com/addons/detail/reelflow-autoscroll-t/kmfpeaccemhgjclfnpbpannihjelakbm",
+    githubLink: "https://github.com/HackMEAny/AutoScroll",
+    techStack: ["Javascript", "HTML 5", "CSS 3", "Git", "CI/CD"],
+    startDate: new Date("2025-07-31"),
+    endDate: new Date("2026-12-24"),
+    companyLogoImg: "/projects/reelflow/dashboard.png",
+    pagesInfoArr: [
+      {
+        title: "Insights Dashboard",
+        description:
+          "30-day stacked chart, platform breakdown, peak day, attention span, ad time saved, and reality-check comparisons — all computed from local storage.",
+        imgArr: ["/projects/reelflow/dashboard.png"],
+      },
+      {
+        title: "Extension Popup",
+        description:
+          "Quick master toggle, today vs all-time watch stats, ad-skip control, configurable scroll delay (0.1s–3s), and per-platform toggles.",
+        imgArr: ["/projects/reelflow/popup.png"],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "ReelFlow is an Apache 2.0 Manifest V3 browser extension published on the Microsoft Edge Add-ons store (works across Chrome, Edge, Brave, Vivaldi, Opera, and Arc). It automates advancing short-form video feeds while surfacing honest, local-only watch-time analytics.",
+      ],
+      bullets: [
+        "Auto-Scroll & Ad Skip: Dedicated content scripts for YouTube Shorts, Instagram Reels, and Facebook Reels with configurable delay (0.1s–3s) and instant skipping of sponsored/paid-partnership posts.",
+        "Local-Only Time & Reel Tracking: Counts active watch time and reels (>2.5s playback) per platform and day in chrome.storage.local — zero servers, zero accounts, zero network requests.",
+        "On-Page HUD & Insights Dashboard: Live reel/time overlay plus a full dashboard featuring a 30-day chart, peak day, attention span, ad time saved, and reality-check stats.",
+        "Quality & Release Pipeline: Smoke/validation scripts, Chromium & Brave load-testing in CI, and automated packaging for store releases.",
+      ],
+    },
+  },
+  {
+    id: "results-consolidated",
+    companyName: "E-MBA Term I Grade Portal",
+    type: "Personal",
+    category: ["Frontend", "Web Dev", "UI/UX"],
+    shortDescription:
+      "Vue 3 + TypeScript grade lookup portal for IIM Bodh Gaya E-MBA Batch II (2026–28), hosted on Cloudflare with PDF extraction, distributions, rankings, and peer comparison.",
+    websiteLink: "https://results.anik3t.dev/",
+    githubLink: "https://github.com/HackMEAny/Results_Consolidated",
+    techStack: ["Vue.js", "Typescript", "Tailwind CSS", "Python", "Cloudflare"],
+    startDate: new Date("2026-12-11"),
+    endDate: new Date("2026-12-11"),
+    companyLogoImg: "/projects/results-consolidated/image.png",
+    pagesInfoArr: [
+      {
+        title: "Grade Portal Views",
+        description:
+          "Student lookup with autocomplete search, course-wise grade distributions across 7 Term I subjects, cohort rankings, and multi-member peer comparison with system-aware dark mode.",
+        imgArr: ["/projects/results-consolidated/image.png"],
+      },
+      {
+        title: "Edge Hosting on Cloudflare",
+        description:
+          "Deployed as a static Vite bundle served over Cloudflare's global edge network at results.anik3t.dev with low-latency HTTPS delivery and SPA routing.",
+        imgArr: [],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "A fast, static Vue 3 + Vite web application hosted on Cloudflare for exploring consolidated Term I grade sheets for IIM Bodh Gaya's E-MBA Batch II (2026–28). Raw PDF grade sheets are parsed and validated offline with Python into a normalized dataset, keeping runtime instant with zero backend dependencies.",
+      ],
+      bullets: [
+        "Cloudflare Hosting & Edge Delivery: Static build served behind Cloudflare's global edge network (results.anik3t.dev) for fast, HTTPS-first delivery with zero origin server overhead.",
+        "PDF Extraction Pipeline: Python script using pdfplumber parses, normalizes, and validates 7 subject PDFs into src/data/grades.json with summary statistics.",
+        "Lookup & Search: Instant student search and detailed per-subject grade breakdown via StudentSearchInput and StudentLookup components.",
+        "Analytics & Comparison: Course distribution explorer (SubjectsExplorer), cohort rankings (RankingsView), and multi-member side-by-side comparison (ComparisonPanel).",
+        "Editorial UI & Theme: Built with Tailwind CSS v4, Instrument Serif / Manrope / JetBrains Mono typography, system-aware dark mode (useTheme), and noindex/nofollow meta tags.",
+      ],
+    },
+  },
+  {
     id: "hotel",
     companyName: "Hotel Sweet Home",
     type: "Professional",
